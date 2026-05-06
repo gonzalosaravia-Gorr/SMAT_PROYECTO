@@ -1,0 +1,13 @@
+# GENERAL
+.vscode/
+.idea/
+
+# BACKEND
+backend/venv/
+backend/__pycache__/
+backend/*.db
+
+# FLUTTER
+mobile/.dart_tool/
+mobile/build/
+mobile/.pub/
